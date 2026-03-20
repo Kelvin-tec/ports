@@ -1,0 +1,211 @@
+@media (max-width: 375px){
+.home-left h3{
+    font-size: 28px;
+}
+.home-right{
+    padding: 10px 20px;
+    margin-top: 5px;
+}
+.service-inner{
+    padding: 5px;
+}
+}
+/* Extra small devices (phones) */
+@media (max-width: 480px) {
+#home{
+    padding:30px;
+    height: auto;
+}
+.bottom-nav-right a{
+    display: none;
+}
+.reum{
+    display: block;
+    padding: 5px 20px;
+    background: #008060;
+    border-radius: 3px;
+}
+.tglmenu i{
+    display: block;
+    font-size: 24px;
+    color: #008060;
+}
+.bottom-nav-mid a{
+    display: none;
+}
+.about{
+    padding:20px ;
+    margin-top: -100px;
+    display: flex;
+    flex-direction: column;
+}
+.home-right{
+    padding: 10px 35px ;
+    margin-top: 0;
+}
+.home-bottom{
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    span,p{
+        font-size: 20px;
+        font-weight: 600;
+        text-align: center;
+        line-height: 30px;
+    }
+}
+.call{
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    margin: 20px 35px;
+    gap: 20px;
+}
+.call h4{
+    padding: 10px;
+    border-radius: 5px;
+}
+.home-background,
+.about,
+.service-inner,
+.contact-content {
+    display: flex;
+    flex-direction: column;
+}
+.top-navbar{
+    display: none;
+}
+.slider-wrapper,
+.service-head{
+    margin-top: -90px;
+}
+.bottom-nav-mid{
+    position: absolute;
+    top: 80%;
+    right: 0;
+    width: 100%;
+    background: white;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 0 20px;
+    transition: all .55s ease;
+    overflow: hidden;
+    border-top: 1px solid gray;
+}
+.bottom-nav-mid a{
+    display: block;
+    color: black;
+    margin: 15px 0;
+}
+.tglmenu{
+    display: block;
+}
+.slider-wrapper .image-list .image-item{
+    width: 280px;
+    height: 250px;
+    object-fit: cover;
+}
+.slider-wrapper .image-list .image-item img{
+        width: 100%;
+    }
+}
+
+/* Small devices (large phones / small tablets) */
+@media (max-width: 768px) {
+.home-background{
+    grid-gap: 5px;
+}
+.home-left{
+    padding: 50px 10px 0 0;
+}
+.home-left button{
+    font-size: 16px;
+}
+.call h4{
+    padding: 5px 10px;
+}
+.call h4 span{
+    margin-left: 3px;
+    padding: 2px 8px;
+}
+.right-img{
+    display: none;
+}
+.main-img{
+    width: 250px;
+    height: 350px;
+}
+.home-bottom{
+    padding: 10px;
+}
+.home-bottom p{
+    font-size: 14px;
+    font-weight: 300;
+}
+.home-bottom span{
+    font-size: 18px;
+    font-weight: 400;
+}
+.service-inner{
+    grid-template-columns: repeat(2,2fr);
+}
+.contact-info {
+    padding: 60PX 30PX 10px 25px;
+}
+.contact-content {
+    padding-right: 10px;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 20px;
+}
+.contact-input {
+    padding-top: 10px;
+    flex-direction: column;
+}
+
+.input-field {
+     width: 100%;
+}
+}
+
+/* Medium devices (tablets / small laptops) */
+@media (max-width: 1024px) {
+.top-navbar{
+    padding: 5px 40px;
+}
+.bottom-navbar{
+    padding: 10px 40px;
+}
+.home{
+    padding:50px;
+}
+.home-left button{
+    padding: 10px;
+}
+.image-container,
+#services,
+.about{
+    padding:100px 20px 10px;
+}
+.contact {
+    padding: 20px;
+
+}
+}
+@keyframes appear {
+    from {
+        opacity: 0;
+        scale: 0.5;
+    }
+
+    to {
+        opacity: 1;
+        scale: 1;
+    }
+}
+
+.bloc {
+    animation: appear linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+}
